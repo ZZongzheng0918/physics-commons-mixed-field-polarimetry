@@ -1,0 +1,9 @@
+Exact fixed-design Pick test PASS
+x = u/R                         alpha
+0.25                            31348.7207134978858
+0.250745053948597303            -46934.5091948162459
+0.252227631848892208            15586.7882283588836
+normalized radius 12 E(X)/M = 0.0159046998278204886
+d_p estimate = sum(alpha[i]*y[i])/12
+d_p estimate = 0.0833122533769489113
+Display rounded. Use --exact for the certified rational values.

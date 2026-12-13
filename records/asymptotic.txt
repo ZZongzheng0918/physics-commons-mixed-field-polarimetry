@@ -1,0 +1,19 @@
+corrected free-node gradients PASS, max extrapolated residual 9.9357e-24
+m= 2  scaled second-coefficient residual 9.375e-38
+m= 3  scaled second-coefficient residual 1.143e-38
+m= 4  scaled second-coefficient residual 1.548e-39
+m= 5  scaled second-coefficient residual 1.825e-38
+m= 6  scaled second-coefficient residual 7.491e-38
+m= 7  scaled second-coefficient residual 2.157e-37
+m= 8  scaled second-coefficient residual 5.092e-37
+m= 9  scaled second-coefficient residual 1.054e-36
+m=10  scaled second-coefficient residual 1.988e-36
+m=11  scaled second-coefficient residual 3.492e-36
+m=12  scaled second-coefficient residual 5.803e-36
+two-bias shift -2A PASS
+m=3, A=1/4, leading design, radius and error after two terms
+h=1e-2  r=0.018482764758208504  residual=9.70197e-7
+h=1e-3  r=0.0159047008492691919  residual=1.09661e-9
+h=1e-4  r=0.0156529101793423134  residual=1.11077e-12
+h=1e-5  r=0.0156277904198539242  residual=1.11221e-15
+h=1e-6  r=0.0156252790360055789  residual=1.11235e-18

@@ -1,0 +1,11 @@
+baseline exact radii 2/3 and 1/8 PASS
+m=2  r=0.063162131561653  exact primal and dual PASS
+m=3  r=0.01590470084928  exact primal and dual PASS
+m=4  r=0.0040053916127846  exact primal and dual PASS
+m=5  r=0.0010087562730011  exact primal and dual PASS
+m=6  r=0.00025406149213264  exact primal and dual PASS
+m=7  r=6.3987933271394e-05  exact primal and dual PASS
+m=8  r=1.6116159214995e-05  exact primal and dual PASS
+m=9  r=4.0590824357158e-06  exact primal and dual PASS
+m=10  r=1.0223420265749e-06  exact primal and dual PASS
+near-collision saturation PASS
